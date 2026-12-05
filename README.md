@@ -2,6 +2,19 @@
 
 Aplikasi kasir (Point of Sales) berbasis web untuk Kafe Titik Temu Kopi menggunakan Laravel 12 dan MySQL.
 
+## Preview Aplikasi
+
+<table>
+  <tr>
+    <td align="center"><strong>Dashboard</strong><br /><img src="docs/dashboard.png" alt="Dashboard POS Titik Temu Kopi" width="420" /></td>
+    <td align="center"><strong>Kasir POS</strong><br /><img src="docs/pos.png" alt="Halaman Kasir POS" width="420" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Riwayat &amp; Arsip Pesanan</strong><br /><img src="docs/pesanan.png" alt="Riwayat Pesanan" width="420" /></td>
+    <td align="center"><strong>Laporan Penjualan</strong><br /><img src="docs/laporan.png" alt="Laporan Penjualan" width="420" /></td>
+  </tr>
+</table>
+
 ## Fitur Utama
 
 - Login multi-user (Admin dan Kasir)
@@ -26,33 +39,3 @@ Aplikasi kasir (Point of Sales) berbasis web untuk Kafe Titik Temu Kopi mengguna
 2. Salin file `.env.example` menjadi `.env`:
    ```bash
    cp .env.example .env
-   ```
-
-3. Buat database baru di phpMyAdmin dengan nama `med_web_01_pos_kafe` (atau sesuaikan nama database di file `.env` pada bagian `DB_DATABASE`).
-
-4. Jalankan perintah instalasi dan setup berikut secara berurutan:
-   ```bash
-   composer install
-   npm install
-   php artisan key:generate
-   php artisan migrate:fresh
-   php artisan db:seed --class=DatabaseSeeder
-   php artisan optimize:clear
-   npm run build
-   php artisan storage:link
-   php artisan serve
-   ```
-
-5. Buka browser dan akses `http://127.0.0.1:8000`.
-
-## Akun Login
-
-Berikut akun bawaan dari seeder untuk mencoba aplikasi:
-
-- **Admin**
-  - Username: `admin`
-  - Password: `password123`
-
-- **Kasir**
-  - Username: `kasir1`
-  - Password: `password123`
